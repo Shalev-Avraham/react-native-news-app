@@ -1,5 +1,6 @@
 # Targilon10
 https://github.com/Shalev-Avraham/Targilon10.git
+
 5 Changes Made to the Code:
 
 1. Theme Color Change: Updated the main app header and active icons from blue to an elegant black.
